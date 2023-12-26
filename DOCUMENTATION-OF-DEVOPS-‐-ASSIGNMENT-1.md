@@ -3,7 +3,7 @@ Q1.Virtualization
 1.Download And Install Virtual Box
 
 
-     ![](f0068739-7c1a-4bab-b2ba-60ba47e40e26)
+     ![image](https://github.com/mohammedsath/mohammed_73772121164/assets/112484287/f04b2f5a-4d4c-4533-93d2-b03d6b76ef0c)
 
 
 
